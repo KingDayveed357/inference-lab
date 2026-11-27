@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+build/
+dist/
+
+# Tooling caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Models and large artifacts: never commit weights (the HF cache lives outside the repo by default)
+*.safetensors
+*.bin
+*.pt
+*.gguf
+models/
+
+# Profiles and scratch output (results/ JSON and PNG ARE committed)
+*.prof
+*.trace.json
+scratch/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
